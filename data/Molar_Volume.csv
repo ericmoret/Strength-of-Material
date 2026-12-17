@@ -1,0 +1,84 @@
+﻿Atomic_Number,Symbol,Name,Vm,Vm_err,Source,Notes
+3,Li,Lithium,13.013,0.003,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 3b","bcc; at 293.15 K, from the selected lattice parameter, which averages: Perlitz & Aruja 1940; Lonsdale & Hume-Rothery 1945; Pearson 1954; Owen & Williams 1954; Covington & Montgomery 1957; Keller et al. 1958; Vogel & Kempter 1959; Nadler & Kempter 1959; Feder 1970 (Beg & Nielson 1976 excluded)"
+4,Be,Beryllium,4.884,0.003,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 4a","hcp; at 293.15 K, from the selected lattice parameter, which averages: Owen et al. 1935; Owen & Pickup 1935; Owen & Richards 1936; Kossolapow & Trapesnikow 1936; Gordon 1949; Kaufman et al. 1950; Schwarzenberger 1959; Martin & Moore 1959; Amonenko et al. 1962b; Mackay & Hill 1963; Dupony et al. 1964 (Neuburger 1932–1935 excluded)"
+5,B,Boron,4.6396,0.005,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 5c–5e","β-rhombohedral; at 293.15 K, from the selected lattice parameter, which averages: β-rhombohedral boron; density measurements of Slack et al. 1988 and lattice data in Tables 5c–5e"
+6,C,Carbon,3.41661,0.00005,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 6i","diamond; at 293.15 K, from the selected lattice parameter, which averages: high-quality natural diamond; individual determinations listed in Table 6i"
+11,Na,Sodium,23.73,0.005,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 11b","bcc; at 293.15 K, from the selected lattice parameter, which averages: Aruja & Perlitz 1938; Sullivan & Weymouth 1964; Feder & Charbnau 1966"
+12,Mg,Magnesium,13.992,0.002,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 12a","hcp; at 293.15 K, from the selected lattice parameter, which averages: Stenzel & Weerts 1932; Jette & Foote 1935; Owen et al. 1935; Ievins et al. 1938; Raynor & Hume-Rothery 1939; Raynor 1940, 1942; Busk 1950; Swanson & Tatge 1953; von Batchelder & Raeuchle 1957; Hardie & Parkins 1959; Morris et al. 1985"
+13,Al,Aluminium,9.996,0.001,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 13a","fcc; at 293.15 K, from the selected lattice parameter, which averages: 46 X-ray determinations, Owen & Iball 1932 to Langelaan & Saimoto 1999 (incl. Jette & Foote 1935; Straumanis 1949, 1959; Swanson & Tatge 1953; Batchelder & Simmons 1965; Cooper 1962)"
+14,Si,Silicon,12.06,,CRC Handbook 84th ed. (Lide 2003),diamond cubic
+15,P,Phosphorus,16.99,,Lange's Handbook 15th ed. (Dean 1999),white P₄
+16,S,Sulfur,15.41,,Lange's Handbook 15th ed. (Dean 1999),α-S (orthorhombic)
+19,K,Potassium,43.93,,Lange's Handbook 15th ed. (Dean 1999),bcc; CRC and Lange agree
+20,Ca,Calcium,25.86,,Lange's Handbook 15th ed. (Dean 1999),fcc
+21,Sc,Scandium,15.06,,Lange's Handbook 15th ed. (Dean 1999),hcp
+22,Ti,Titanium,10.62,,Lange's Handbook 15th ed. (Dean 1999),α-Ti (hcp)
+23,V,Vanadium,8.49,,CRC Handbook 84th ed. (Lide 2003),"bcc; CRC 8.49, Lange 8.34 cm³/mol; CRC value used"
+24,Cr,Chromium,7.27,,Lange's Handbook 15th ed. (Dean 1999),bcc
+25,Mn,Manganese,7.53,,CRC Handbook 84th ed. (Lide 2003),"α-Mn; CRC 7.53, Lange 7.62 cm³/mol; CRC value used"
+26,Fe,Iron,7.1,,Lange's Handbook 15th ed. (Dean 1999),α-Fe (bcc)
+27,Co,Cobalt,6.62,,Lange's Handbook 15th ed. (Dean 1999),ε-Co (hcp)
+28,Ni,Nickel,6.59,,Lange's Handbook 15th ed. (Dean 1999),fcc
+29,Cu,Copper,7.09,,Lange's Handbook 15th ed. (Dean 1999),fcc
+30,Zn,Zinc,9.16,,Lange's Handbook 15th ed. (Dean 1999),hcp
+31,Ga,Gallium,11.81,,Lange's Handbook 15th ed. (Dean 1999),orthorhombic
+32,Ge,Germanium,13.64,,CRC Handbook 84th ed. (Lide 2003),diamond cubic
+33,As,Arsenic,13.08,,Lange's Handbook 15th ed. (Dean 1999),gray As (rhombohedral)
+34,Se,Selenium,16.42,,Lange's Handbook 15th ed. (Dean 1999),gray Se (hexagonal)
+35,Br,Bromine,25.76,,Lange's Handbook 15th ed. (Dean 1999),liquid Br₂ at 25 °C
+37,Rb,Rubidium,55.79,,Lange's Handbook 15th ed. (Dean 1999),bcc
+38,Sr,Strontium,33.19,,Lange's Handbook 15th ed. (Dean 1999),fcc
+39,Y,Yttrium,19.88,,Lange's Handbook 15th ed. (Dean 1999),hcp
+40,Zr,Zirconium,13.99,,Lange's Handbook 15th ed. (Dean 1999),α-Zr (hcp)
+41,Nb,Niobium,10.84,,Lange's Handbook 15th ed. (Dean 1999),bcc
+42,Mo,Molybdenum,9.33,,Lange's Handbook 15th ed. (Dean 1999),bcc
+43,Tc,Technetium,8.9,,CRC Handbook 84th ed. (Lide 2003),"hcp; radioactive, no standard atomic weight: M of ⁹⁸Tc used"
+44,Ru,Ruthenium,8.35,,CRC Handbook 84th ed. (Lide 2003),"hcp; CRC 8.35, Lange 8.12 cm³/mol; CRC value used"
+45,Rh,Rhodium,8.29,,Lange's Handbook 15th ed. (Dean 1999),fcc
+46,Pd,Palladium,8.85,,Lange's Handbook 15th ed. (Dean 1999),fcc
+47,Ag,Silver,10.28,,Lange's Handbook 15th ed. (Dean 1999),fcc
+48,Cd,Cadmium,13,,Lange's Handbook 15th ed. (Dean 1999),hcp
+49,In,Indium,15.71,,Lange's Handbook 15th ed. (Dean 1999),tetragonal
+50,Sn,Tin,16.34,,Lange's Handbook 15th ed. (Dean 1999),white β-Sn
+51,Sb,Antimony,18.18,,Lange's Handbook 15th ed. (Dean 1999),rhombohedral
+52,Te,Tellurium,20.45,,Lange's Handbook 15th ed. (Dean 1999),hexagonal
+53,I,Iodine,25.72,,CRC Handbook 84th ed. (Lide 2003),"solid I₂; CRC 25.72, Lange 27.41 cm³/mol; 25.72 cm³/mol used"
+55,Cs,Caesium,68.87,,CRC Handbook 84th ed. (Lide 2003),"bcc; CRC 68.87, Lange 70.75 cm³/mol; CRC value used"
+56,Ba,Barium,37.94,,CRC Handbook 84th ed. (Lide 2003),"bcc; CRC 37.94, Lange 39.13 cm³/mol; CRC value used"
+57,La,Lanthanum,22.54,,Lange's Handbook 15th ed. (Dean 1999),α-La
+58,Ce,Cerium,20.69,,Lange's Handbook 15th ed. (Dean 1999),γ-Ce (fcc)
+59,Pr,Praseodymium,20.81,,CRC Handbook 84th ed. (Lide 2003),"α-Pr; CRC 20.81, Lange 21.76 cm³/mol; 20.81 cm³/mol used"
+60,Nd,Neodymium,20.58,,Lange's Handbook 15th ed. (Dean 1999),α-Nd
+61,Pm,Promethium,19.96,,CRC Handbook 84th ed. (Lide 2003),"double hcp; radioactive, no standard atomic weight: M of ¹⁴⁵Pm used"
+62,Sm,Samarium,19.99,,Lange's Handbook 15th ed. (Dean 1999),α-Sm
+63,Eu,Europium,28.98,,Lange's Handbook 15th ed. (Dean 1999),bcc
+64,Gd,Gadolinium,19.91,,Lange's Handbook 15th ed. (Dean 1999),hcp
+65,Tb,Terbium,19.31,,Lange's Handbook 15th ed. (Dean 1999),hcp
+66,Dy,Dysprosium,19.03,,Lange's Handbook 15th ed. (Dean 1999),hcp
+67,Ho,Holmium,18.76,,Lange's Handbook 15th ed. (Dean 1999),hcp
+68,Er,Erbium,18.45,,Lange's Handbook 15th ed. (Dean 1999),hcp
+69,Tm,Thulium,18.13,,Lange's Handbook 15th ed. (Dean 1999),hcp
+70,Yb,Ytterbium,25.08,,Lange's Handbook 15th ed. (Dean 1999),fcc
+71,Lu,Lutetium,17.78,,Lange's Handbook 15th ed. (Dean 1999),hcp
+72,Hf,Hafnium,13.41,,Lange's Handbook 15th ed. (Dean 1999),hcp
+73,Ta,Tantalum,11.03,,CRC Handbook 84th ed. (Lide 2003),"bcc; CRC 11.03, Lange 10.84 cm³/mol; CRC value used"
+74,W,Tungsten,9.55,,Lange's Handbook 15th ed. (Dean 1999),bcc
+75,Re,Rhenium,8.95,,CRC Handbook 84th ed. (Lide 2003),"hcp; CRC 8.95, Lange 8.86 cm³/mol; CRC value used"
+76,Os,Osmium,8.41,,Lange's Handbook 15th ed. (Dean 1999),hcp
+77,Ir,Iridium,8.49,,Lange's Handbook 15th ed. (Dean 1999),fcc
+78,Pt,Platinum,9.09,,"Savitskii, Physical Metallurgy of Platinum Metals (Pergamon 1978)","fcc; CRC 9.07, Lange 9.25 cm³/mol; 9.09 cm³/mol used (ρ = 21.45 g/cm³, annealed, 20 °C, Savitskii 1978)"
+79,Au,Gold,10.21,,Lange's Handbook 15th ed. (Dean 1999),fcc
+80,Hg,Mercury,14.82,,CRC Handbook 84th ed. (Lide 2003),liquid at 25 °C
+81,Tl,Thallium,17.25,,Lange's Handbook 15th ed. (Dean 1999),hcp
+82,Pb,Lead,18.27,,Lange's Handbook 15th ed. (Dean 1999),fcc
+83,Bi,Bismuth,21.37,,Lange's Handbook 15th ed. (Dean 1999),rhombohedral
+84,Po,Polonium,22.73,,Lange's Handbook 15th ed. (Dean 1999),"α-Po (simple cubic); radioactive, no standard atomic weight: M of ²⁰⁹Po used"
+88,Ra,Radium,45.21,,CRC Handbook 84th ed. (Lide 2003),"bcc; radioactive, no standard atomic weight: M of ²²⁶Ra used. CRC 45.21, Lange 41.10 cm³/mol; CRC value used"
+89,Ac,Actinium,22.55,,Lange's Handbook 15th ed. (Dean 1999),"fcc; radioactive, no standard atomic weight: M of ²²⁷Ac used"
+90,Th,Thorium,19.83,,Lange's Handbook 15th ed. (Dean 1999),fcc
+91,Pa,Protactinium,15,,CRC Handbook 84th ed. (Lide 2003),tetragonal; only CRC lists a value
+92,U,Uranium,12.46,,Lange's Handbook 15th ed. (Dean 1999),α-U
+93,Np,Neptunium,11.74,,CRC Handbook 84th ed. (Lide 2003),"α-Np; radioactive, no standard atomic weight: M of ²³⁷Np used"
+94,Pu,Plutonium,12.32,,Lange's Handbook 15th ed. (Dean 1999),"α-Pu; radioactive, no standard atomic weight: M of ²⁴⁴Pu used"
+95,Am,Americium,20.25,,CRC Handbook 84th ed. (Lide 2003),"double hcp; radioactive, no standard atomic weight: M of ²⁴³Am used"
+96,Cm,Curium,18.29,,CRC Handbook 84th ed. (Lide 2003),"double hcp; radioactive, no standard atomic weight: M of ²⁴⁷Cm used"

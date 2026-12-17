@@ -1,0 +1,79 @@
+﻿Atomic_Number,Symbol,Name,E,E_err,Source,Notes
+3,Li,Lithium,4.91,4.2,Cardarelli 2008,"phase: β-Li | E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 12 C11, C12, C44: E_V 14.8, E_R 6.3 GPa"
+4,Be,Beryllium,303,,"ASM Handbook Vol. 2 (1990), Properties of Pure Metals","polycrystalline, vacuum hot-pressed; Cardarelli gives 318 GPa"
+5,B,Boron,440,,Cardarelli 2008,phase: β-rhombo
+6,C,Carbon,980,3.6,Cardarelli 2008,"phase: diamond | E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 12 C11, C12, C44: E_V 1144.8, E_R 1137.6 GPa"
+11,Na,Sodium,10,2,Simmons & Wang (1971),"Cardarelli gives 6.8 GPa | E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 12 C11, C12, C44: E_V 7.2, E_R 3.3 GPa"
+12,Mg,Magnesium,44.7,,Cardarelli 2008,
+13,Al,Aluminium,70.2,0.3,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 70.4, E_R 69.7 GPa"
+14,Si,Silicon,162.9,3.1,"Kittel (2005), Ch. 3, Table 12 (measured single-crystal constants), Voigt-Reuss-Hill average","Voigt–Reuss–Hill average of Kittel Ch. 3 Table 12 C11, C12, C44; E_err = ½(E_V − E_R): E_V 166.0, E_R 159.8 GPa; Cardarelli gives 113 GPa"
+15,P,Phosphorus,30.4,,Cardarelli 2008,phase: P4
+16,S,Sulfur,17.8,,Cardarelli 2008,phase: α-S
+19,K,Potassium,3.175,0.8,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 3.3, E_R 1.6 GPa"
+20,Ca,Calcium,19.6,,Cardarelli 2008,phase: α-Ca
+21,Sc,Scandium,74.4,,Cardarelli 2008,phase: α-Sc
+22,Ti,Titanium,120.2,,Cardarelli 2008,phase: α-Ti
+23,V,Vanadium,127.6,,Cardarelli 2008,
+24,Cr,Chromium,279,,Cardarelli 2008,
+25,Mn,Manganese,191,,Cardarelli 2008,
+26,Fe,Iron,208.2,,Cardarelli 2008,
+27,Co,Cobalt,211,,Cardarelli 2008,phase: ε-Co
+28,Ni,Nickel,207,18.1,"ASM Handbook Vol. 2 (1990), Properties of Pure Metals","tension; Cardarelli gives 199.5 GPa | E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 241.5, E_R 205.3 GPa"
+29,Cu,Copper,129.8,17.6,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 144.7, E_R 109.4 GPa"
+30,Zn,Zinc,104.5,,Cardarelli 2008,
+31,Ga,Gallium,9.81,,Cardarelli 2008,
+32,Ge,Germanium,132.6,3.5,"Kittel (2005), Ch. 3, Table 12 (measured single-crystal constants), Voigt-Reuss-Hill average","Voigt–Reuss–Hill average of Kittel Ch. 3 Table 12 C11, C12, C44; E_err = ½(E_V − E_R): E_V 136.1, E_R 129.1 GPa. ASM gives directional values Y100 103.3, Y110 138.0, Y111 155.5 GPa; Cardarelli gives 79.9 GPa"
+33,As,Arsenic,22,,Cardarelli 2008,phase: gray arsenic
+34,Se,Selenium,10,,Simmons & Wang (1971),Cardarelli gives 58 GPa
+37,Rb,Rubidium,2.35,,Cardarelli 2008,
+38,Sr,Strontium,15.7,,Cardarelli 2008,
+39,Y,Yttrium,63.5,,Cardarelli 2008,
+40,Zr,Zirconium,97.1,,Cardarelli 2008,
+41,Nb,Niobium,104.9,,Cardarelli 2008,
+42,Mo,Molybdenum,324.8,,Cardarelli 2008,
+43,Tc,Technetium,407,,Cardarelli 2008,
+44,Ru,Ruthenium,432,,Cardarelli 2008,
+45,Rh,Rhodium,379,,Cardarelli 2008,
+46,Pd,Palladium,121,14.9,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 146.2, E_R 116.4 GPa"
+47,Ag,Silver,82.7,10.5,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 91.3, E_R 70.4 GPa"
+48,Cd,Cadmium,62.6,,Cardarelli 2008,
+49,In,Indium,10.6,,Cardarelli 2008,
+50,Sn,Tin,49.9,,Cardarelli 2008,phase: white Sn
+51,Sb,Antimony,54.7,,Cardarelli 2008,
+52,Te,Tellurium,47.1,,Cardarelli 2008,
+55,Cs,Cesium,1.69,,Cardarelli 2008,
+56,Ba,Barium,12.8,,Cardarelli 2008,
+57,La,Lanthanum,36.6,,Cardarelli 2008,phase: α-La
+58,Ce,Cerium,33.6,,Cardarelli 2008,phase: γ-Ce
+59,Pr,Praseodymium,37.3,,Cardarelli 2008,phase: α-Pr
+60,Nd,Neodymium,41.4,,Cardarelli 2008,phase: α-Nd
+61,Pm,Promethium,46,,Cardarelli 2008,phase: α-Pm
+62,Sm,Samarium,49.7,,Cardarelli 2008,phase: α-Sm
+63,Eu,Europium,18.2,,Cardarelli 2008,
+64,Gd,Gadolinium,54.8,,Cardarelli 2008,phase: α-Gd
+65,Tb,Terbium,55.7,,Cardarelli 2008,phase: α-Tb
+66,Dy,Dysprosium,61.4,,Cardarelli 2008,phase: α-Dy
+67,Ho,Holmium,64.8,,Cardarelli 2008,
+68,Er,Erbium,69.9,,Cardarelli 2008,
+69,Tm,Thulium,74,,Cardarelli 2008,
+70,Yb,Ytterbium,23.9,,Cardarelli 2008,
+71,Lu,Lutetium,68.6,,Cardarelli 2008,
+72,Hf,Hafnium,141,,Cardarelli 2008,
+73,Ta,Tantalum,185.7,4.1,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 186.7, E_R 178.6 GPa"
+74,W,Tungsten,411,0.1,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 410.1, E_R 410.1 GPa"
+75,Re,Rhenium,463,,Simmons & Wang (1971),Cardarelli gives 520 GPa
+76,Os,Osmium,558.6,,Cardarelli 2008,
+77,Ir,Iridium,528,,Cardarelli 2008,
+78,Pt,Platinum,172.4,,Cardarelli 2008,
+79,Au,Gold,78.5,9.5,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 87.9, E_R 68.8 GPa"
+81,Tl,Thallium,7.9,,Cardarelli 2008,
+82,Pb,Lead,16.1,5,Cardarelli 2008,"E_err = ½(E_V − E_R), Voigt and Reuss bounds from Kittel Ch. 3 Table 11 C11, C12, C44: E_V 28.9, E_R 18.9 GPa"
+83,Bi,Bismuth,34,,Cardarelli 2008,
+84,Po,Polonium,26,,Cardarelli 2008,
+88,Ra,Radium,13.2,,Cardarelli 2008,
+89,Ac,Actinium,25,,Cardarelli 2008,
+90,Th,Thorium,78.3,,Cardarelli 2008,
+91,Pa,Protactinium,76,,Cardarelli 2008,
+92,U,Uranium,208,,Simmons & Wang (1971),α-U; Cardarelli gives 177 GPa
+93,Np,Neptunium,68,,Cardarelli 2008,
+94,Pu,Plutonium,87.5,,Cardarelli 2008,

@@ -1,0 +1,83 @@
+﻿Atomic_Number,Symbol,Name,d,d_err,Source,Notes
+3,Li,Lithium,303.914,0.026,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 3b","derived from the selected lattice parameter at 293.15 K: bcc, a = 0.35093(3) nm; d = a√3/2. Lattice parameter averages: Perlitz & Aruja 1940; Lonsdale & Hume-Rothery 1945; Pearson 1954; Owen & Williams 1954; Covington & Montgomery 1957; Keller et al. 1958; Vogel & Kempter 1959; Nadler & Kempter 1959; Feder 1970 (Beg & Nielson 1976 excluded)"
+4,Be,Beryllium,222.566,0.035,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 4a","derived from the selected lattice parameter at 293.15 K: hcp, a = 0.22860(6), c = 0.35842(7) nm; d = √(a²/3 + c²/4), between basal planes. Lattice parameter averages: Owen et al. 1935; Owen & Pickup 1935; Owen & Richards 1936; Kossolapow & Trapesnikow 1936; Gordon 1949; Kaufman et al. 1950; Schwarzenberger 1959; Martin & Moore 1959; Amonenko et al. 1962b; Mackay & Hill 1963; Dupony et al. 1964 (Neuburger 1932–1935 excluded)"
+6,C,Carbon,154.459,0.002,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 6i","derived from the selected lattice parameter at 293.15 K: diamond, a = 0.356707(5) nm; d = a√3/4. Lattice parameter averages: high-quality natural diamond; individual determinations listed in Table 6i"
+9,F,Fluorine,144,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+10,Ne,Neon,316,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",solid at 4 K
+11,Na,Sodium,371.3,0.026,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 11b","derived from the selected lattice parameter at 293.15 K: bcc, a = 0.42874(3) nm; d = a√3/2. Lattice parameter averages: Aruja & Perlitz 1938; Sullivan & Weymouth 1964; Feder & Charbnau 1966"
+12,Mg,Magnesium,319.681,0.023,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 12a","derived from the selected lattice parameter at 293.15 K: hcp, a = 0.32091(3), c = 0.52103(5) nm; d = √(a²/3 + c²/4). Lattice parameter averages: Stenzel & Weerts 1932; Jette & Foote 1935; Owen et al. 1935; Ievins et al. 1938; Raynor & Hume-Rothery 1939; Raynor 1940, 1942; Busk 1950; Swanson & Tatge 1953; von Batchelder & Raeuchle 1957; Hardie & Parkins 1959; Morris et al. 1985"
+13,Al,Aluminium,286.329,0.014,"Arblaster, Selected Values of the Crystallographic Properties of Elements (ASM International, 2018), Table 13a","derived from the selected lattice parameter at 293.15 K: fcc, a = 0.40493(2) nm; d = a/√2. Lattice parameter averages: 46 X-ray determinations, Owen & Iball 1932 to Langelaan & Saimoto 1999 (incl. Jette & Foote 1935; Straumanis 1949, 1959; Swanson & Tatge 1953; Batchelder & Simmons 1965; Cooper 1962)"
+14,Si,Silicon,235,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+17,Cl,Chlorine,202,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",solid at 93 K
+18,Ar,Argon,376,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",solid at 4 K
+19,K,Potassium,452.5,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",Kittel value at 5 K
+20,Ca,Calcium,395,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+21,Sc,Scandium,325,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+22,Ti,Titanium,289,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4","hcp, c/a = 1.587"
+23,V,Vanadium,262,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+24,Cr,Chromium,250,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+25,Mn,Manganese,224,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+26,Fe,Iron,248,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+27,Co,Cobalt,250,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4","ASM lists a distance only for β-Co (fcc, 250.61 pm)"
+28,Ni,Nickel,249,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+29,Cu,Copper,256,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+30,Zn,Zinc,266,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+31,Ga,Gallium,244,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+32,Ge,Germanium,245,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+33,As,Arsenic,316,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+34,Se,Selenium,232,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+36,Kr,Krypton,400,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",solid at 4 K
+37,Rb,Rubidium,483.7,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",Kittel value at 5 K
+38,Sr,Strontium,430,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+39,Y,Yttrium,355,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+40,Zr,Zirconium,317,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4","ASM gives two α-phase distances, 312 and 316 pm; 312 pm used"
+41,Nb,Niobium,286,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+42,Mo,Molybdenum,272,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+43,Tc,Technetium,271,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+44,Ru,Ruthenium,265,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+45,Rh,Rhodium,269,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+46,Pd,Palladium,275,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+47,Ag,Silver,289,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+48,Cd,Cadmium,298,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+49,In,Indium,325,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+50,Sn,Tin,302,,"ASM Handbook Vol. 2 (1990), Properties of Pure Metals","Kittel gives 281 pm for grey α-Sn (diamond); ASM gives 302 pm for white β-Sn, which is used"
+51,Sb,Antimony,291,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+52,Te,Tellurium,286,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+53,I,Iodine,354,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+54,Xe,Xenon,434,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",solid at 4 K
+55,Cs,Caesium,523.5,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",Kittel value at 5 K
+56,Ba,Barium,435,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+57,La,Lanthanum,373,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+58,Ce,Cerium,365,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+59,Pr,Praseodymium,363,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+60,Nd,Neodymium,366,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+62,Sm,Samarium,359,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+63,Eu,Europium,396,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+64,Gd,Gadolinium,358,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+65,Tb,Terbium,352,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+66,Dy,Dysprosium,351,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+67,Ho,Holmium,349,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+68,Er,Erbium,347,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+69,Tm,Thulium,354,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+70,Yb,Ytterbium,388,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+71,Lu,Lutetium,343,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+72,Hf,Hafnium,313,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+73,Ta,Tantalum,286,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+74,W,Tungsten,274,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+75,Re,Rhenium,274,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+76,Os,Osmium,268,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+77,Ir,Iridium,271,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+78,Pt,Platinum,277,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+79,Au,Gold,288,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",ASM prints 28.78 nm
+80,Hg,Mercury,301,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",solid at 227 K
+81,Tl,Thallium,340.8,,"ASM Handbook Vol. 2 (1990), Properties of Pure Metals","derived from the ASM lattice parameters a = 345.60 pm, c = 552.48 pm (hcp); d = √(a²/3 + c²/4). Kittel gives 346 pm"
+82,Pb,Lead,350,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+83,Bi,Bismuth,307,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+84,Po,Polonium,334,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+89,Ac,Actinium,376,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+90,Th,Thorium,360,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+91,Pa,Protactinium,321,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+92,U,Uranium,275,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+93,Np,Neptunium,262,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",
+94,Pu,Plutonium,310,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",ASM gives 250 pm for α-Pu
+95,Am,Americium,361,,"Kittel, Introduction to Solid State Physics, 8th ed. (2005), Ch. 1 Table 4",

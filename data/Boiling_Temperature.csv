@@ -1,0 +1,93 @@
+﻿Atomic_Number,Symbol,Name,Tb,Tb_err,Source,Notes
+1,H,Hydrogen,20.271,,CRC Handbook (Haynes 2011),gas at STP (H₂)
+2,He,Helium,4.222,,CRC Handbook (Haynes 2011),gas at STP
+3,Li,Lithium,1615.15,,CRC Handbook (Haynes 2011),
+4,Be,Beryllium,2742,,Kaye & Laby (1993),Lange's Handbook (Dean 1999) gives 2740 K
+5,B,Boron,4273.15,,CRC Handbook (Haynes 2011),phase: β-rhombo
+7,N,Nitrogen,77.355,,CRC Handbook (Haynes 2011),gas at STP (N₂)
+8,O,Oxygen,90.188,,CRC Handbook (Haynes 2011),gas at STP (O₂)
+9,F,Fluorine,85.04,,CRC Handbook (Haynes 2011),gas at STP (F₂)
+10,Ne,Neon,27.104,,CRC Handbook (Haynes 2011),gas at STP
+11,Na,Sodium,1156.09,,CRC Handbook (Haynes 2011),
+12,Mg,Magnesium,1363.15,,CRC Handbook (Haynes 2011),
+13,Al,Aluminium,2792.15,,CRC Handbook (Haynes 2011),
+14,Si,Silicon,3538.15,,CRC Handbook (Haynes 2011),
+15,P,Phosphorus,553.65,,CRC Handbook (Haynes 2011),white phosphorus; red P sublimes at ~704 K
+16,S,Sulfur,717.75,,CRC Handbook (Haynes 2011),orthorhombic α-S
+17,Cl,Chlorine,239.11,,CRC Handbook (Haynes 2011),gas at STP (Cl₂)
+18,Ar,Argon,87.302,,CRC Handbook (Haynes 2011),gas at STP
+19,K,Potassium,1032.15,,CRC Handbook (Haynes 2011),
+20,Ca,Calcium,1757.15,,CRC Handbook (Haynes 2011),
+21,Sc,Scandium,3109.15,,CRC Handbook (Haynes 2011),
+22,Ti,Titanium,3560.15,,CRC Handbook (Haynes 2011),phase: α-Ti
+23,V,Vanadium,3680.15,,CRC Handbook (Haynes 2011),
+24,Cr,Chromium,2944.15,,CRC Handbook (Haynes 2011),
+25,Mn,Manganese,2334.15,,CRC Handbook (Haynes 2011),
+26,Fe,Iron,3134.15,,CRC Handbook (Haynes 2011),
+27,Co,Cobalt,3200.15,,CRC Handbook (Haynes 2011),
+28,Ni,Nickel,3186.15,,CRC Handbook (Haynes 2011),
+29,Cu,Copper,2835.15,,CRC Handbook (Haynes 2011),
+30,Zn,Zinc,1180.15,,CRC Handbook (Haynes 2011),
+31,Ga,Gallium,2477.15,,CRC Handbook (Haynes 2011),
+32,Ge,Germanium,3106.15,,CRC Handbook (Haynes 2011),
+33,As,Arsenic,876.15,,CRC Handbook (Haynes 2011),gray arsenic sublimes at ~887 K (614°C) at 1 atm; no liquid phase at standard pressure
+34,Se,Selenium,958.15,,CRC Handbook (Haynes 2011),
+35,Br,Bromine,331.95,,CRC Handbook (Haynes 2011),liquid at STP (Br₂)
+36,Kr,Krypton,119.735,,CRC Handbook (Haynes 2011),gas at STP
+37,Rb,Rubidium,961.15,,CRC Handbook (Haynes 2011),
+38,Sr,Strontium,1650.15,,CRC Handbook (Haynes 2011),
+39,Y,Yttrium,3618.15,,CRC Handbook (Haynes 2011),
+40,Zr,Zirconium,4682.15,,CRC Handbook (Haynes 2011),
+41,Nb,Niobium,5017.15,,CRC Handbook (Haynes 2011),
+42,Mo,Molybdenum,4912.15,,CRC Handbook (Haynes 2011),
+43,Tc,Technetium,4538.15,,CRC Handbook (Haynes 2011),radioactive
+44,Ru,Ruthenium,4423.15,,CRC Handbook (Haynes 2011),
+45,Rh,Rhodium,3968.15,,CRC Handbook (Haynes 2011),
+46,Pd,Palladium,3236.15,,CRC Handbook (Haynes 2011),
+47,Ag,Silver,2435.15,,CRC Handbook (Haynes 2011),
+48,Cd,Cadmium,1040.15,,CRC Handbook (Haynes 2011),
+49,In,Indium,2345.15,,CRC Handbook (Haynes 2011),
+50,Sn,Tin,2875.15,,CRC Handbook (Haynes 2011),white Sn
+51,Sb,Antimony,1860.15,,CRC Handbook (Haynes 2011),
+52,Te,Tellurium,1261.15,,CRC Handbook (Haynes 2011),
+53,I,Iodine,457.55,,CRC Handbook (Haynes 2011),solid at STP (I₂)
+54,Xe,Xenon,165.051,,CRC Handbook (Haynes 2011),gas at STP
+55,Cs,Caesium,944.15,,CRC Handbook (Haynes 2011),
+56,Ba,Barium,2118.15,,CRC Handbook (Haynes 2011),
+57,La,Lanthanum,3737.15,,CRC Handbook (Haynes 2011),phase: α-La
+58,Ce,Cerium,3716.15,,CRC Handbook (Haynes 2011),phase: γ-Ce
+59,Pr,Praseodymium,3793.15,,CRC Handbook (Haynes 2011),phase: α-Pr
+60,Nd,Neodymium,3347.15,,CRC Handbook (Haynes 2011),phase: α-Nd
+61,Pm,Promethium,3273.15,,CRC Handbook (Haynes 2011),radioactive; Lange's Handbook (Dean 1999) marks its 3000 °C value as estimated
+62,Sm,Samarium,2067.15,,CRC Handbook (Haynes 2011),
+63,Eu,Europium,1802.15,,CRC Handbook (Haynes 2011),
+64,Gd,Gadolinium,3546.15,,CRC Handbook (Haynes 2011),phase: α-Gd
+65,Tb,Terbium,3503.15,,CRC Handbook (Haynes 2011),phase: α-Tb
+66,Dy,Dysprosium,2840.15,,CRC Handbook (Haynes 2011),phase: α-Dy
+67,Ho,Holmium,2973.15,,CRC Handbook (Haynes 2011),
+68,Er,Erbium,3141.15,,CRC Handbook (Haynes 2011),
+69,Tm,Thulium,2223.15,,CRC Handbook (Haynes 2011),
+70,Yb,Ytterbium,1469.15,,CRC Handbook (Haynes 2011),phase: β-Yb
+71,Lu,Lutetium,3675.15,,CRC Handbook (Haynes 2011),
+72,Hf,Hafnium,4876.15,,CRC Handbook (Haynes 2011),
+73,Ta,Tantalum,5731.15,,CRC Handbook (Haynes 2011),
+74,W,Tungsten,5828.15,,CRC Handbook (Haynes 2011),
+75,Re,Rhenium,5869.15,,CRC Handbook (Haynes 2011),
+76,Os,Osmium,5285.15,,CRC Handbook (Haynes 2011),
+77,Ir,Iridium,4701.15,,CRC Handbook (Haynes 2011),
+78,Pt,Platinum,4149,,"Arblaster, Platinum Metals Rev. 49, 141–149 (2005), Table III","normal boiling point at 1 atm, derived by Arblaster from the selected heat of sublimation (565 ± 2 kJ/mol); no uncertainty is stated for the boiling point itself. Vapour-pressure measurements used: Hampson & Walker, J. Res. NBS 65A, 289 (1961); Plante, Sessoms & Fitch, J. Res. NBS 74A, 647 (1970); Dreger & Margrave, J. Phys. Chem. 64, 1323 (1960); Jones, Langmuir & Mackay, Phys. Rev. 30, 201 (1927). CRC gives 4098.15 K"
+79,Au,Gold,3129.15,,CRC Handbook (Haynes 2011),
+80,Hg,Mercury,629.88,,CRC Handbook (Haynes 2011),liquid at STP
+81,Tl,Thallium,1746.15,,CRC Handbook (Haynes 2011),
+82,Pb,Lead,2022.15,,CRC Handbook (Haynes 2011),
+83,Bi,Bismuth,1837.15,,CRC Handbook (Haynes 2011),
+84,Po,Polonium,1235.15,,CRC Handbook (Haynes 2011),radioactive; phase: α-Po
+86,Rn,Radon,211.5,,CRC Handbook (Haynes 2011),gas at STP; radioactive
+88,Ra,Radium,2010,,Kaye & Laby (1993),radioactive; not listed in CRC
+89,Ac,Actinium,3471.15,,CRC Handbook (Haynes 2011),radioactive; Kaye & Laby gives 3573 K
+90,Th,Thorium,5061.15,,CRC Handbook (Haynes 2011),radioactive
+92,U,Uranium,4404.15,,CRC Handbook (Haynes 2011),radioactive; phase: α-U
+93,Np,Neptunium,4273,,Kaye & Laby (1993),radioactive; not listed in CRC
+94,Pu,Plutonium,3501.15,,CRC Handbook (Haynes 2011),radioactive
+95,Am,Americium,2284.15,,CRC Handbook (Haynes 2011),radioactive; Kaye & Laby gives 2880 K
+96,Cm,Curium,3383,,Kaye & Laby (1993),radioactive; CRC lists ~3100 °C marked 'circa' (approximate)
