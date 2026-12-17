@@ -3,6 +3,8 @@
 This project contains the LaTeX source and data for a paper on estimating the
 theoretical strength of solids from their boiling points.
 
+Read the [compiled paper](./StrengthofMaterial.pdf).
+
 ## Build the paper
 
 Install a TeX distribution with XeLaTeX, `latexmk`, and the packages used by
