@@ -1050,7 +1050,9 @@ elements are ordered by atomic number.
 %% ---- Table B1: FCC ----
 \begin{table}
     \centering
-    \begin{tabular}{lrrrrr}\toprule
+    \begin{tabular}{rllrrrrr}\toprule
+         $Z$&
+         Symbol&
          Element&
          \shortstack{$T_b$\\(K)}&
          \shortstack{$E$\\(GPa)}&
@@ -1059,13 +1061,13 @@ elements are ordered by atomic number.
          \shortstack{Dev.\\(\%)}\\\midrule
     \global\firsttablerowtrue
     \DTLforeach*[\DTLiseq{\CrystalStr}{Face-centered Cubic}]{all}{%
-      \Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
+      \Zn=Atomic_Number,\Sym=Symbol,\Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
       \STp={σT pred.},\STe={σT exp.},\STd={σT dev.},%
       \STpe={σT pred. err.},\STee={σT exp. err.},\STde={σT dev. err.}%
     }{%
       \ifdefempty{\STp}{}{%
         \iffirsttablerow\global\firsttablerowfalse\else\\\fi
-        \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
+        \Zn & \Sym & \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
         & \PMone{\STp}{\STpe}
         & \ifdefempty{\STe}{--}{\PMone{\STe}{\STee}}
         & \ifdefempty{\STd}{--}{\PMpct{\STd}{\STde}}%
@@ -1081,7 +1083,9 @@ elements are ordered by atomic number.
 %% ---- Table B2: BCC ----
 \begin{table}
     \centering
-    \begin{tabular}{lrrrrr}\toprule
+    \begin{tabular}{rllrrrrr}\toprule
+         $Z$&
+         Symbol&
          Element&
          \shortstack{$T_b$\\(K)}&
          \shortstack{$E$\\(GPa)}&
@@ -1090,13 +1094,13 @@ elements are ordered by atomic number.
          \shortstack{Dev.\\(\%)}\\\midrule
     \global\firsttablerowtrue
     \DTLforeach*[\DTLiseq{\CrystalStr}{Body-centered Cubic}]{all}{%
-      \Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
+      \Zn=Atomic_Number,\Sym=Symbol,\Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
       \STp={σT pred.},\STe={σT exp.},\STd={σT dev.},%
       \STpe={σT pred. err.},\STee={σT exp. err.},\STde={σT dev. err.}%
     }{%
       \ifdefempty{\STp}{}{%
         \iffirsttablerow\global\firsttablerowfalse\else\\\fi
-        \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
+        \Zn & \Sym & \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
         & \PMone{\STp}{\STpe}
         & \ifdefempty{\STe}{--}{\PMone{\STe}{\STee}}
         & \ifdefempty{\STd}{--}{\PMpct{\STd}{\STde}}%
@@ -1112,7 +1116,9 @@ elements are ordered by atomic number.
 %% ---- Table B3: HCP ----
 \begin{table}
     \centering
-    \begin{tabular}{lrrrrr}\toprule
+    \begin{tabular}{rllrrrrr}\toprule
+         $Z$&
+         Symbol&
          Element&
          \shortstack{$T_b$\\(K)}&
          \shortstack{$E$\\(GPa)}&
@@ -1121,13 +1127,13 @@ elements are ordered by atomic number.
          \shortstack{Dev.\\(\%)}\\\midrule
     \global\firsttablerowtrue
     \DTLforeach*[\DTLiseq{\CrystalStr}{Hexagonal Close-packed}]{all}{%
-      \Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
+      \Zn=Atomic_Number,\Sym=Symbol,\Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
       \STp={σT pred.},\STe={σT exp.},\STd={σT dev.},%
       \STpe={σT pred. err.},\STee={σT exp. err.},\STde={σT dev. err.}%
     }{%
       \ifdefempty{\STp}{}{%
         \iffirsttablerow\global\firsttablerowfalse\else\\\fi
-        \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
+        \Zn & \Sym & \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
         & \PMone{\STp}{\STpe}
         & \ifdefempty{\STe}{--}{\PMone{\STe}{\STee}}
         & \ifdefempty{\STd}{--}{\PMpct{\STd}{\STde}}%
@@ -1143,7 +1149,9 @@ elements are ordered by atomic number.
 %% ---- Table B4: BCT ----
 \begin{table}
     \centering
-    \begin{tabular}{lrrrrr}\toprule
+    \begin{tabular}{rllrrrrr}\toprule
+         $Z$&
+         Symbol&
          Element&
          \shortstack{$T_b$\\(K)}&
          \shortstack{$E$\\(GPa)}&
@@ -1152,13 +1160,13 @@ elements are ordered by atomic number.
          \shortstack{Dev.\\(\%)}\\\midrule
     \global\firsttablerowtrue
     \DTLforeach*[\DTLiseq{\CrystalStr}{Body-centered Tetragonal}]{all}{%
-      \Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
+      \Zn=Atomic_Number,\Sym=Symbol,\Elem=Name,\CrystalStr=Crystal_Structure,\Tb=Boiling_Point,\Emod={Modulus/Young},%
       \STp={σT pred.},\STe={σT exp.},\STd={σT dev.},%
       \STpe={σT pred. err.},\STee={σT exp. err.},\STde={σT dev. err.}%
     }{%
       \ifdefempty{\STp}{}{%
         \iffirsttablerow\global\firsttablerowfalse\else\\\fi
-        \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
+        \Zn & \Sym & \Elem & \fpeval{round(\Tb,0)} & \fpeval{round(\Emod,1)}
         & \PMone{\STp}{\STpe}
         & \ifdefempty{\STe}{--}{\PMone{\STe}{\STee}}
         & \ifdefempty{\STd}{--}{\PMpct{\STd}{\STde}}%
