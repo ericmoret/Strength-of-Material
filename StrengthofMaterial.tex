@@ -317,178 +317,112 @@
 
 \section{Abstract}\label{abstract}
 
-The theoretical (ideal) strength of a crystal, which is the stress needed
-to break all of its atomic bonds across a plane at once, is a fundamental
-property that is difficult to obtain. It cannot be measured directly in
-ordinary materials, which fail at defects far below the ideal limit, and
-it is usually estimated only through electronic-structure calculations or
-through the surface energy, which is itself hard to measure. This work
-tests a proposal by Vefa A. Moustafaev that the boiling point, a
-property tabulated for nearly every element, acts as a thermodynamic
-proxy for cohesive bond energy and so fixes the ideal strength. The
-resulting closed-form expression depends only on the boiling temperature,
-the elastic modulus, and the atomic volume, and the same reasoning yields
-a companion estimate of the surface energy. Predictions are compared
-across the periodic table against experimental surface energies and the
-corresponding Griffith-Orowan ideal strengths, grouped by crystal
-structure. The agreement is close for both cubic and hexagonal metals: the
-median deviation of the ideal strength is \FCCmedDev{} percent for
-face-centered cubic elements, \BCCmedDev{} percent for body-centered
-cubic elements, and \HCPmedDev{} percent for hexagonal close-packed
-elements. The corresponding surface-energy deviations
-(\FCCmedDevGS{}, \BCCmedDevGS{} and \HCPmedDevGS{} percent) are about
-twice as large, because the strength scales as the square root of the
-surface energy. Where an uncertainty is available, most deviations are
-comparable to it; it is dominated by the experimental surface energy. The two large
-outliers, beryllium and zinc, are the hexagonal elements with the most
-distorted axial ratios, and their deviations follow from anisotropic
-bonding. The approach requires no per-material fitting and no
-electronic-structure computation.
+We test a closed-form relation proposed by Vefa A. Moustafaev,
+$\sigma_T=\sqrt{2k_BT_bE/V_a}$, in which the boiling point stands in for
+the cohesive energy, together with its companion surface-energy estimate
+$\gamma_S=2k_BT_bd/V_a$. Against experimental surface energies and the
+corresponding Griffith-Orowan ideal strengths, the median deviation in
+ideal strength is \FCCmedDev{}\,\% for face-centered cubic,
+\BCCmedDev{}\,\% for body-centered cubic and \HCPmedDev{}\,\% for
+hexagonal close-packed elements (\FCCmedDevGS{}, \BCCmedDevGS{} and
+\HCPmedDevGS{}\,\% in surface energy). Where an uncertainty is available,
+most deviations are comparable to it. Replacing the boiling point by
+measured cohesive energies does not reduce the scatter, so the residuals
+do not come from the proxy. The two large outliers, beryllium and zinc,
+are the hexagonal metals with the most distorted axial ratios. The
+relation uses no per-material fitting and no electronic-structure
+computation.
 
 \enlargethispage{\baselineskip}
 \begin{multicols}{2}
 
 \section{1. Introduction}\label{introduction}
 
-Every crystalline solid has a theoretical, or ideal, strength: the stress
-that would be required to pull a perfect, defect-free crystal apart by
-breaking all of its atomic bonds across a plane at once~[2,~4]. This quantity is
-fundamental, but it is hard to obtain. Measuring it directly is nearly
-impossible because real materials contain dislocations and microscopic
-flaws, and therefore fail at a small fraction of their ideal
-strength~[1].
-Estimating it from theory usually requires either detailed
-electronic-structure calculations or the surface energy~[3], which is itself
-difficult to measure and varies considerably from one experiment to the
-next.
+The ideal strength of a crystal, the stress needed to separate two atomic
+planes of a defect-free lattice~[2,~4], is not accessible to bulk testing,
+since real materials fail at flaws far below it~[1]. It is usually
+estimated from electronic-structure calculations or from the surface
+energy through the Griffith-Orowan relation~[3], itself an uncertain
+quantity.
 
-This work tests a simple alternative proposed by Vefa A. Moustafaev. The
-central idea is that a single, widely tabulated property, the boiling
-point, already carries most of the information needed. The boiling point
-reflects how strongly the atoms are bound to each other, so it can serve
-as a thermodynamic proxy for the cohesive energy of the solid. From that
-starting point, both the theoretical tensile strength and the surface
-energy can be written in closed form using only standard handbook-level
-data.
-
-Two points are worth stating at the outset. First, the target is the
-ideal, defect-free strength of the crystal, not the yield or tensile
-strength of an engineering material, which is much lower because of
-defects. Second, the appeal of the approach is its simplicity and reach:
-it predicts surface energy and ideal strength from three or four
-properties that are tabulated for nearly every element, with no
-per-material fitting and no electronic-structure computation. The aim of
-this paper is to clearly define the relationship and to map how far it
-holds across the periodic table.
+Vefa A. Moustafaev proposed that the boiling point, tabulated for nearly
+every element, carries the cohesive-energy information needed. This paper
+states the resulting relations for ideal strength and surface energy,
+tests them across the periodic table, and identifies where and why they
+fail.
 
 \section{2. Theoretical Formulation}\label{theoretical-formulation}
 
-The central hypothesis is that the boiling point serves as a robust
-thermodynamic proxy for the cohesive bond energy of a solid. The boiling
-point measures the energy scale at which the thermal motion overcomes the
-cohesion that holds atoms in the condensed phase, so it tracks the
-strength of interatomic bonding. On this basis, the theoretical tensile
-strength can be written in a closed form
+The boiling point is taken as a proxy for the cohesive energy: by
+Trouton's rule the molar entropy of vaporization is roughly constant
+(about 11\,R), so the heat of vaporization, and with it the cohesive
+energy per atom, scales with~$T_b$. The ideal tensile strength is then
 
 \begin{equation}
   \boxed{\sigma_{T} = \sqrt{\frac{2\,k_{B}\,T_{b}\,E}{V_{a}}}}
   \label{eq:theoretical_strength}
 \end{equation}
 
-where \emph{$k_{B}$} is the Boltzmann constant, \emph{$T_{b}$} is the
-absolute boiling temperature, \emph{$E$} is the elastic (Young's)
-modulus, and \emph{$V_{a}$} is the volume occupied by a single atom. The
-grouping \(2\,k_{B}\,T_{b}/V_{a}\) is a cohesive energy density built
-from the boiling point and the atomic packing. Multiplying it by the
-stiffness \emph{E} and taking the square root follows the classical
-Griffith and Orowan form for the ideal strength~[1,~3]. The boiling point works
-as a cohesive energy proxy due to Trouton's rule: the molar entropy of
-vaporization is roughly constant across elements (about 11\,R), so the
-heat of vaporization, and hence the cohesive energy per atom, scales
-linearly with~$T_b$. The factor of 2 in the numerator is empirical,
-chosen for quantitative agreement across the periodic table.
-
-The same reasoning yields a thermodynamic estimate of the surface
-energy~$\gamma_{S}$,
+with $k_B$ the Boltzmann constant, $T_b$ the boiling temperature, $E$ the
+Young's modulus and $V_a$ the atomic volume. The factor of 2 is
+empirical. The corresponding surface energy is
 
 \begin{equation}
   \gamma_{S} \approx \frac{2\,k_{B}\,T_{b}\,d}{V_{a}}
   \label{eq:surface_energy}
 \end{equation}
 
-where \emph{d} is the nearest-neighbor spacing between atoms.
-Equation~\eqref{eq:theoretical_strength} is exactly what results when
-this surface energy is inserted into the standard Griffith-Orowan
-ideal-strength relation~[1,~3,~4],
+with $d$ the nearest-neighbor distance. Inserted into the Griffith-Orowan
+relation~[1,~3,~4],
 
 \begin{equation}
-  \sigma_{T} = \sqrt{\frac{E\,\gamma_S}{d}}
+  \sigma_{T} = \sqrt{\frac{E\,\gamma_S}{d}},
   \label{eq:griffith_orowan}
 \end{equation}
 
-since the spacing \emph{d} cancels. The strength prediction therefore
-depends only on the boiling temperature, the elastic modulus, and the
-atomic volume, whereas the surface-energy prediction additionally uses
-the nearest-neighbor distance.
+it gives Equation~\eqref{eq:theoretical_strength}, $d$ cancelling.
 
 \section{3. Data and Methods}\label{data-and-methods}
 
-For each element, we compiled standard reference values for the boiling
-point~$T_b$, the polycrystalline Young's modulus~$E$, the crystal
-structure, and the nearest-neighbor distance~$d$. Boiling points were
-taken from the CRC Handbook of Chemistry and Physics~[9], or from Kaye
-and Laby~[10] where the CRC entry is missing or doubtful (beryllium);
-for platinum we used the critically assessed value of Arblaster~[26].
-Young's moduli were taken from Cardarelli~[11]. Where Cardarelli's value
-is doubtful we used instead a measured polycrystalline value from the ASM
-Handbook~[17] (beryllium and nickel), the polycrystalline averages of
-Simmons and Wang~[12], or, for silicon and germanium, the
-Voigt--Reuss--Hill average of the single-crystal elastic constants listed
-by Kittel~[8]. For lithium, carbon, sodium and lead, the moduli retained lie
-outside the Voigt--Reuss bounds computed from those single-crystal
-constants; this does not affect the deviations reported below, in which
-the modulus cancels. Molar volumes were computed from the
-room-temperature densities listed in the CRC Handbook~[13] and Lange's
-Handbook~[14], retaining the value common to both when they agree within
-1~percent and the value of the more recent CRC Handbook otherwise (for
-platinum, the annealed-metal density of Savitskii~[16]), together with
-the IUPAC standard atomic weights~[15]. Nearest-neighbor distances were
-taken from the table of crystal data in Kittel~[8], except for tin, for
-which that table lists the grey $\alpha$ phase, and thallium, for which
-the tabulated value equals the lattice parameter~$a$; for these two
-elements the distance was taken from, or derived from the lattice
-parameters given in, the ASM Handbook~[17]. For the light elements
-Li, Be, B, C, Na, Mg and Al, the molar volume and nearest-neighbor
-distance were instead derived from the room-temperature lattice parameters
-selected by Arblaster~[25], which come with stated uncertainties. To test
-the boiling point against the quantity it stands for, we also used the
-cohesive energies~$E_c$ of the elements (the energy to separate the solid
-at 0\,K into free atoms) tabulated by Kittel from data supplied by
-Brewer~[8]. Crystal structures were taken from the table of crystal
-structures of the elements in Kittel~[8], except for tin, for which the
-white $\beta$ form is used as for its other properties. The source
-retained for each
-element, and the alternative values, are listed in the accompanying data
-files.
+Boiling points are from the CRC Handbook~[9], or from Kaye and Laby~[10]
+where the CRC entry is missing or doubtful (beryllium); for platinum we
+use the assessed value of Arblaster~[26]. Young's moduli are from
+Cardarelli~[11], replaced where doubtful by a measured polycrystalline
+value from the ASM Handbook~[17] (beryllium, nickel), the polycrystalline
+averages of Simmons and Wang~[12], or, for silicon and germanium, the
+Voigt-Reuss-Hill average of the single-crystal constants in
+Kittel~[8]. For lithium, carbon, sodium and lead the retained moduli lie
+outside the Voigt-Reuss bounds of those constants; the deviations below
+are unaffected, since the modulus cancels. Molar volumes $V_m$ are from
+the densities in the CRC~[13] and Lange's~[14] handbooks, taking the CRC
+value when the two differ by more than 1\,\% (for platinum, the
+annealed-metal density of Savitskii~[16]), with IUPAC atomic
+weights~[15]; $V_a=V_m/N_A$. Nearest-neighbor distances and crystal
+structures are from Kittel~[8], except for white $\beta$-tin and for
+thallium, whose tabulated distance equals the lattice parameter~$a$; for
+these, $d$ is from the ASM Handbook~[17]. For Li, Be, B, C, Na, Mg and Al,
+$V_m$ and $d$ are derived from the lattice parameters selected by
+Arblaster~[25]. Cohesive energies $E_c$ are from Kittel, after
+Brewer~[8]. The data files list the source retained for each value.
 
-The atomic volume~$V_a$ was obtained from the tabulated molar volume,
-$V_a = V_m/N_A$, where $N_A$ is the Avogadro number. This is equivalent
-to computing the atomic volume from the measured density,
-$V_a = M/(\rho\,N_A)$, and avoids the need to reconstruct the unit cell
-geometry and the atoms-per-cell count from crystallographic parameters.
+The reference ideal strength $\sTexp$ is
+Equation~\eqref{eq:griffith_orowan} evaluated with the experimental
+surface energy~[18--24], one value per element; we call it the
+experimental strength, although the ideal strength is not measurable in
+bulk. Because $\sTpred$ is the same relation evaluated with
+Equation~\eqref{eq:surface_energy}, the strength comparison is a test of
+the surface-energy estimate in different units, not an independent
+validation. Elements are grouped as face-centered cubic (FCC),
+body-centered cubic (BCC), hexagonal close-packed (HCP) and body-centered
+tetragonal (BCT).
 
-Each input carries the uncertainty stated by its source where one is
-given: the experimental surface energies~[18--24], the lattice-derived
-molar volumes and distances of the light elements~[25], and the boiling
-point of platinum~[26]. For the cubic elements whose single-crystal
-elastic constants are listed by Kittel~[8] (Ch.~3, Tables~11 and~12),
-the uncertainty of the polycrystalline modulus was taken as half the
-spread between the Voigt and Reuss bounds computed from those constants;
-this bounds the effect of grain orientation rather than measurement
-error. The handbook tables~[9--14] give no uncertainties. Writing
-$r_X = \delta X/X$ for the relative uncertainty of a quantity~$X$, the
-uncertainties were propagated in quadrature through
-Equations~\eqref{eq:theoretical_strength}--\eqref{eq:griffith_orowan}:
+Uncertainties are those stated by the sources: the surface
+energies~[18--24], Arblaster's lattice-derived values~[25] and the
+platinum boiling point~[26]. For the cubic elements with single-crystal
+constants in Kittel~[8] (Ch.~3, Tables~11 and~12), the modulus
+uncertainty is half the Voigt-Reuss spread, a bound on grain-orientation
+effects rather than a measurement error. The handbooks~[9--14] give
+none. With $r_X = \delta X/X$, propagation in quadrature gives
 \begin{align}
   \frac{\delta\sTpred}{\sTpred} &= \tfrac12\sqrt{r_{T_b}^2 + r_E^2 + r_{V_m}^2},
   \label{eq:err_pred}\\
@@ -501,107 +435,27 @@ Equations~\eqref{eq:theoretical_strength}--\eqref{eq:griffith_orowan}:
     &= \sqrt{r_{T_b}^2 + r_d^2 + r_{V_m}^2}.
   \label{eq:err_gamma}
 \end{align}
-The modulus cancels in the ratio of Equation~\eqref{eq:err_ratio} and in
-the predicted surface energy, because it enters both sides of the
-comparison. The uncertainty of the percentage deviation
-$|\sTpred-\sTexp|/\sTexp$ is therefore that of the ratio, and it is
-dominated by the experimental surface energy. Inputs with no stated
-uncertainty contribute zero, so all propagated uncertainties are lower
-bounds. Every input, uncertainty and derived value is listed in the
-accompanying data file, so each row can be recomputed independently.
-
-The theoretical strength and surface energy were computed directly from
-Equations~\eqref{eq:theoretical_strength} and~\eqref{eq:surface_energy}.
-To assess the predictions we used two reference quantities. For surface
-energy we used experimental surface energies of the solid metals, traced
-to the original measurements~[18--24] (one selected value per element). For strength we used a reference
-ideal strength obtained from the Griffith-Orowan relation,
-Equation~\eqref{eq:griffith_orowan}, evaluated with the experimental
-surface energy. We refer to this quantity as the ``experimental''
-theoretical strength throughout, with the understanding that the ideal
-strength of a defect-free crystal is not directly accessible by bulk
-mechanical testing.
-
-An important point of interpretation: because the reference ideal strength
-is itself derived from the experimental surface energy through the
-Griffith-Orowan relation, and the predicted strength is the same relation
-evaluated with the thermodynamic surface energy, the strength comparison
-is, at root, a test of the surface-energy estimate. Agreement on strength
-follows from agreement on surface energy, since the two share the modulus
-and the spacing. The independent empirical content of the comparison lies
-in the surface-energy prediction. We report both the strength and
-surface-energy comparisons, but they should be understood as one
-comparison expressed in two sets of units, not as two independent
-validations.
-
-All elements were grouped by crystal structure (face-centered cubic,
-body-centered cubic, hexagonal close-packed, and body-centered tetragonal) so that
-the quality of the prediction could be examined as a function of lattice
-symmetry.
+The modulus cancels in Equations~\eqref{eq:err_ratio}
+and~\eqref{eq:err_gamma}, so the uncertainty of the deviation is
+dominated by the experimental surface energy. Inputs without a stated
+uncertainty contribute zero, so these are lower bounds. Every input,
+uncertainty and derived value is in the accompanying data file.
 
 \section{4. Results}\label{results}
 
-Across the elements for which an experimental surface energy is available,
-the thermodynamic estimate of Equation~\eqref{eq:surface_energy}
-reproduces the reference values with a median absolute deviation of
-\CubicMedDevGS{} percent for cubic metals. Representative cases include
-copper (\GSPred{Cu} against \GSExp{Cu}\,J/m$^2$),
-silver (\GSPred{Ag} against \GSExp{Ag}\,J/m$^2$),
-nickel (\GSPred{Ni} against \GSExp{Ni}\,J/m$^2$),
-gold (\GSPred{Au} against \GSExp{Au}\,J/m$^2$) and
-tungsten (\GSPred{W} against \GSExp{W}\,J/m$^2$).
+Figure~\ref{fig:parity} and Table~\ref{tab:summary} summarize the strength
+comparison for the \scN{} elements in the four structure groups. The
+median deviation is \FCCmedDev{}\,\% for FCC, \BCCmedDev{}\,\% for BCC
+and \HCPmedDev{}\,\% for HCP metals; in surface energy, the median over
+the cubic metals is \CubicMedDevGS{}\,\%. The least-squares fit shown in
+Figure~\ref{fig:parity} uses full-precision values.
 
-The strength comparison for all \scN{} validated elements is shown in
-Figure~\ref{fig:parity} and summarized in Table~\ref{tab:summary}. For
-cubic metals, the agreement is close. Among the face-centered cubic
-elements the predicted and reference strengths differ by a median of
-\FCCmedDev{} percent:
-copper (\STPred{Cu} versus \STExp{Cu}\,GPa),
-silver (\STPred{Ag} versus \STExp{Ag}\,GPa),
-gold (\STPred{Au} versus \STExp{Au}\,GPa),
-nickel (\STPred{Ni} versus \STExp{Ni}\,GPa),
-platinum (\STPred{Pt} versus \STExp{Pt}\,GPa),
-aluminum (\STPred{Al} versus \STExp{Al}\,GPa) and
-lead (\STPred{Pb} versus \STExp{Pb}\,GPa).
-The body-centered cubic elements behave similarly, with a median
-deviation of \BCCmedDev{} percent:
-tungsten (\STPred{W} versus \STExp{W}\,GPa),
-tantalum (\STPred{Ta} versus \STExp{Ta}\,GPa),
-niobium (\STPred{Nb} versus \STExp{Nb}\,GPa),
-iron (\STPred{Fe} versus \STExp{Fe}\,GPa),
-molybdenum (\STPred{Mo} versus \STExp{Mo}\,GPa) and
-chromium (\STPred{Cr} versus \STExp{Cr}\,GPa).
-In both groups, the predicted and reference values cluster around the
-diagonal in Figure~\ref{fig:parity}; molybdenum and chromium, which
-deviate by about 12 percent in opposite directions, are discussed in
-Section~5.
-
-To quantify the overall agreement, a linear regression of the form
-$\hat{\sigma}_T^{\,\mathrm{pred.}} = m\,\sigma_T^{\mathrm{exp.}} + b$
-was fitted by ordinary least squares across all \scN{} elements; the
-resulting slope, intercept, and coefficient of determination $R^2$ are
-annotated directly on Figure~\ref{fig:parity}. All regression
-quantities were computed from full-precision values of $\sigma_T$;
-the rounded entries in Table~\ref{tab:summary} may therefore differ
-slightly from results back-calculated using tabulated figures alone.
-
-The hexagonal close-packed elements show a median deviation of
-\HCPmedDev{} percent, comparable to the cubic groups:
-cobalt (\STPred{Co} versus \STExp{Co}\,GPa, \STDev{Co} percent),
-thallium (\STPred{Tl} versus \STExp{Tl}\,GPa, \STDev{Tl} percent) and
-titanium (\STPred{Ti} versus \STExp{Ti}\,GPa, \STDev{Ti} percent)
-all fall close to the diagonal. Two elements deviate significantly:
-zinc (\STPred{Zn} versus \STExp{Zn}\,GPa, \STDevInt{Zn} percent
-underprediction) and beryllium (\STPred{Be} versus \STExp{Be}\,GPa,
-\STDevInt{Be} percent overprediction). These are the two hexagonal
-elements with the most distorted axial ratios (see Section~5).
-
-For the two body-centered tetragonal elements with available data,
-indium (\STPred{In} versus \STExp{In}\,GPa, \STDev{In} percent) and
-tin (\STPred{Sn} versus \STExp{Sn}\,GPa, \STDev{Sn} percent),
-the deviations are greater at a median of \BCTmedDev{} percent.
-The small sample and the low symmetry of these soft metals make them a
-weak test of the formula.
+Six elements deviate by more than 10\,\%: beryllium (\STDevInt{Be}\,\%,
+overpredicted) and zinc (\STDevInt{Zn}\,\%, underpredicted), the HCP
+metals with the most distorted axial ratios; molybdenum (\STDev{Mo}\,\%)
+and chromium (\STDev{Cr}\,\%), in opposite directions; and the two BCT
+metals, indium (\STDev{In}\,\%) and tin (\STDev{Sn}\,\%), a small,
+low-symmetry sample. They are discussed in Section~5.
 
 \end{multicols}
 
@@ -611,7 +465,7 @@ weak test of the formula.
 \begin{tikzpicture}
 \begin{axis}[
     width=\textwidth,
-    height=0.85\textwidth,
+    height=\textwidth,
     xlabel={$\sTexp$\ (GPa)},
     ylabel={$\sTpred$\ (GPa)},
     xmin=0, xmax=75,
@@ -719,175 +573,93 @@ Tables~B1--B4.}
 
 \section{5. Discussion}\label{discussion}
 
-The central result is that, for cubic and hexagonal close-packed metals,
-a single thermodynamic property, the
-boiling point, together with the elastic modulus and the atomic volume,
-reproduces the ideal strength to within a few percent. This supports the
-underlying hypothesis that the boiling point is a faithful proxy of the
-cohesive energy that resists the separation of atomic planes.
-
-This hypothesis can be tested directly against measured cohesive
+The proxy can be tested directly against measured cohesive
 energies~[8]. For the \ecN{} elements with an experimental surface energy
-(including silicon and bismuth, since this test does not depend on the
-structure groups of Figure~\ref{fig:parity}),
-the ratio $E_c/(R\,T_b)$ is \EcRatioMean{} on average and varies by
-\EcRatioCV{} percent from element to element: the boiling point tracks the
-cohesive energy closely, but not exactly. The decisive test is whether
-that variation explains the prediction errors. If the factor $2k_BT_b$ in
-Equation~\eqref{eq:surface_energy} is replaced by the measured cohesive
-energy per atom, with a single constant chosen to preserve the average,
-the scatter of $\gamma_S^{\mathrm{pred.}}/\gamma_S^{\mathrm{exp.}}$
-(standard deviation of its logarithm) is \ScatterEc{} percent, against
-\ScatterTb{} percent with the boiling point itself. The boiling point
-therefore performs as well as the cohesive energy it stands for, and the
-remaining deviations do not come from the proxy: beryllium and zinc, for
-instance, remain the outliers with either quantity. The comparison also
-gives a scale to the factor of two. Since $2k_BT_b$ amounts to about
-\EcFraction{} percent of the cohesive energy per atom, the relation
-assigns to the creation of a surface a fixed fraction of the cohesive
-energy, of the order of the fraction of bonds that a surface atom loses.
-In a simple broken-bond count, an atom on a close-packed face loses 3 of
-its 12 bonds, and each broken bond is shared between the two new
-surfaces, so the energy per surface atom is $3/24 = 12.5$ percent of the
-cohesive energy.
+(silicon and bismuth included, as this test does not depend on
+structure), $E_c/(R\,T_b)$ averages \EcRatioMean{} with an
+element-to-element spread of \EcRatioCV{}\,\%. Replacing $2k_BT_b$ in
+Equation~\eqref{eq:surface_energy} by the measured cohesive energy per
+atom, rescaled to the same mean, gives a scatter of
+$\gamma_S^{\mathrm{pred.}}/\gamma_S^{\mathrm{exp.}}$ (standard deviation
+of its logarithm) of \ScatterEc{}\,\%, against \ScatterTb{}\,\% with the
+boiling point. The boiling point thus performs as well as the quantity it
+stands for, and the residuals, including beryllium and zinc, do not come
+from the proxy. The comparison also scales the factor of two: $2k_BT_b$
+is about \EcFraction{}\,\% of the cohesive energy per atom, close to the
+$3/24 = 12.5$\,\% of a broken-bond count for a close-packed face (3 of 12
+bonds broken, each shared by two surfaces).
 
-The formula implicitly assumes that bonding is isotropic, that is, that
-the cohesive energy distributes uniformly over the coordination shell.
-This assumption holds well for cubic metals, where symmetry enforces
-isotropy, and for hexagonal metals whose axial ratio $c/a$ is close to
-the ideal value of $\sqrt{8/3} \approx 1.633$, where the bonding
-environment is nearly isotropic. It breaks down when $c/a$ departs
-significantly from the ideal, because a distorted axial ratio signals
-that bonds along the $c$-axis and in the basal plane differ in strength.
+The relation assumes isotropic bonding, which holds for cubic metals and
+for HCP metals near the ideal axial ratio $c/a=\sqrt{8/3}\approx1.633$.
+Beryllium ($c/a = 1.568$) has partly covalent sp bonds concentrated in the
+basal plane: $T_b$ (2742\,K) reflects the full cohesive energy, while the
+orientation-averaged surface energy is lower, and the formula
+overpredicts by \STDevInt{Be}\,\%. Zinc ($c/a = 1.856$) has weak, nearly
+van der Waals inter-layer bonding: $T_b$ (1180\,K) is set by that escape
+path, while the surface energy includes the stronger in-plane bonds, and
+the formula underpredicts by \STDevInt{Zn}\,\%. Cobalt ($c/a=1.623$) and
+titanium (1.588) are within \STDev{Co} and \STDev{Ti}\,\%. The size of
+the $c/a$ distortion tracks the size of the error; its sign sets the
+direction only for the two large outliers.
 
-The two hexagonal outliers illustrate this clearly and symmetrically.
-Beryllium ($c/a = 1.568$, compressed 4.0 percent below ideal) has strong
-sp-hybridized partially covalent bonds concentrated in the basal plane.
-Its boiling point (2742\,K) captures the full cohesive energy, but the
-surface energy, averaged over crystallographic orientations, is lower
-because the directional bonds do not contribute equally to every cleavage
-face. The formula overpredicts the surface energy and hence the strength
-by \STDevInt{Be} percent. Zinc ($c/a = 1.856$, elongated 13.7 percent above ideal)
-has the most distorted axial ratio of any hexagonal metal. Bonding is
-concentrated in the basal plane, with the inter-layer cohesion so weak
-that it approaches van der Waals character. The boiling point (1180\,K)
-is set by this weak inter-layer bonding, since that is the escape path
-during vaporization, but the measured surface energy picks up the stronger
-in-plane contribution. The formula underpredicts by \STDevInt{Zn} percent.
+Among the BCC metals, tungsten (\STDev{W}\,\%), tantalum (\STDev{Ta}\,\%),
+niobium (\STDev{Nb}\,\%) and iron (\STDev{Fe}\,\%) agree within their
+propagated uncertainties. Iron needs no magnetic correction: its surface
+energy was measured at 1700\,K in paramagnetic $\delta$-iron~[24], a
+magnetically disordered state like that at the boiling point. Molybdenum
+(\STDev{Mo}\,$\pm$\,\STDevErr{Mo}\,\%, overpredicted) and chromium
+(\STDev{Cr}\,$\pm$\,\STDevErr{Cr}\,\%, underpredicted) deviate by about
+twice their uncertainty. Each rests on a single high-temperature
+measurement (zero creep at 2773\,K; grain-boundary grooving at
+1823\,K~[18]) whose temperature dependence and method bias are not in the
+stated uncertainty, so we attribute these deviations to no specific
+mechanism.
 
-Cobalt ($c/a = 1.623$, $-0.6$ percent) and titanium ($c/a = 1.588$,
-$-2.8$ percent) are much closer to the ideal ratio. Their bonding is
-nearly isotropic and the formula reproduces their strengths to
-\STDev{Co} and \STDev{Ti} percent, respectively. The magnitude of the
-$c/a$ deviation from the ideal thus tracks the magnitude of the
-prediction error. For the two large outliers the sign of the deviation
-(compressed vs.\ elongated) also sets the direction of the error
-(overprediction vs.\ underprediction); for the near-ideal elements the
-errors are only a few percent and their sign carries no clear
-information.
+Among the FCC metals, aluminum (\STDev{Al}\,$\pm$\,\STDevErr{Al}\,\%) and
+platinum (\STDev{Pt}\,$\pm$\,\STDevErr{Pt}\,\%) lie within their
+uncertainty; for aluminum, published clean-surface values range from 0.98
+to 1.50\,J/m$^2$ because of the native oxide. Lead
+(\STDev{Pb}\,$\pm$\,\STDevErr{Pb}\,\%) exceeds its uncertainty, itself a
+lower bound since $T_b$, $V_m$ and $d$ carry none; the $6s^2$ inert pair
+may shift its balance between cohesion and surface energy.
 
-Among the body-centered cubic metals, tungsten (\STDev{W} percent), tantalum (\STDev{Ta}), niobium
-(\STDev{Nb}) and iron (\STDev{Fe}) agree within their propagated
-uncertainties. Iron needs no magnetic correction: its surface
-energy was measured by the zero-creep method at 1700\,K, in the
-paramagnetic $\delta$ phase well above the Curie temperature
-(1043\,K)~[24], so the measurement and the boiling point both refer to
-magnetically disordered iron. Molybdenum
-(\STDev{Mo}\,$\pm$\,\STDevErr{Mo} percent, overpredicted) and chromium
-(\STDev{Cr}\,$\pm$\,\STDevErr{Cr} percent, underpredicted) deviate by
-about twice their propagated uncertainty, in opposite directions. Each
-rests on a single high-temperature measurement (zero creep at 2773\,K
-for molybdenum, grain-boundary grooving at 1823\,K for
-chromium~[18]), and the temperature dependence of the surface energy and
-the systematic differences between measurement techniques are not
-included in the stated uncertainties. We therefore do not attribute
-these two deviations to a specific physical mechanism; additional
-surface-energy measurements for both metals would settle whether they
-reflect the formula or the reference values.
-
-The remaining deviations among the cubic metals are those of aluminum
-(\STDev{Al}\,$\pm$\,\STDevErr{Al} percent), platinum
-(\STDev{Pt}\,$\pm$\,\STDevErr{Pt} percent) and lead
-(\STDev{Pb}\,$\pm$\,\STDevErr{Pb} percent), where the uncertainty is
-the one propagated through Equation~\eqref{eq:err_ratio}. For aluminum
-and platinum the deviation is smaller than this uncertainty, which comes
-almost entirely from the experimental surface energy, so no structural
-explanation is required. Aluminum is a case where measurement uncertainty
-is especially relevant: its surfaces instantly oxidize and every
-experimental value of the clean-surface energy contends with a native
-Al$_2$O$_3$ layer. The published values range from about 0.98 to
-1.50\,J/m$^2$, and if the true clean-surface value is higher than the
-1.14\,J/m$^2$ used here, the discrepancy shrinks. Platinum and lead sit
-in a regime where relativistic electronic effects (5d-band stiffening
-for Pt; the $6s^2$ inert pair for Pb) could modestly shift the balance
-between bulk cohesion and surface energy. For platinum the deviation lies
-within the uncertainty of the inputs, and no conclusion should be drawn
-from it. For lead the surface energy is known to about 1 percent, the
-propagated uncertainty is several times smaller than the deviation, and
-the discrepancy therefore appears to be real, although the inputs without
-a stated uncertainty ($T_b$, $V_m$, $d$) keep that uncertainty a lower
-bound.
-
-The approach sits within an established tradition of relating
-surface energy and cohesion to bulk thermodynamic quantities, a tradition
-exemplified by the work of David Tabor at Cambridge, where Moustafaev
-carried out postdoctoral research in 1970--71. Broken-bond models~[6],
-estimates of solid surface energy from liquid surface tension~[5], and
-first-principles surface-energy calculations~[7] all connect surface
-properties to the energy of atomic bonding. The contribution here is not
-the existence of such a link but its compactness: a single closed form,
-expressed in the boiling point, that yields surface energy and ideal
-strength together and that can be evaluated for almost any element from
-handbook data, with no parameter adjusted per material and no
-electronic-structure computation.
+The approach belongs to a tradition of linking surface energy to
+cohesion, represented by the work of David Tabor at Cambridge, where
+Moustafaev was a postdoctoral researcher in 1970--71: broken-bond
+models~[6], estimates from liquid surface tension~[5] and first-principles
+calculations~[7]. Its contribution is compactness: one closed form,
+evaluated from handbook data without fitted parameters, gives both
+surface energy and ideal strength.
 
 \section{6. Limitations and Outlook}\label{limitations-and-outlook}
 
-Several steps would strengthen the case. The reference strengths should
-be tested against independent estimates of ideal strength, in particular
-first-principles calculations and, where they exist, measurements on
-whiskers and nanostructures that approach the defect-free limit. The
-treatment of anisotropy should be made explicit through
-orientation-dependent moduli and surface energies; the $c/a$ analysis in
-Section~5 suggests that a structure-aware version of the
-relation, incorporating directional elastic constants and facet-resolved
-surface energies, could extend its reach to the hexagonal outliers and to
-lower-symmetry crystals. The physical origin of the numerical factor of
-two in Equations~\eqref{eq:theoretical_strength}
-and~\eqref{eq:surface_energy} deserves a first-principles derivation; the
-cohesive-energy comparison in Section~5 suggests that it
-encodes the fraction of bonds broken at a surface, which a
-structure-resolved broken-bond count could make explicit. Finally, the propagated
-uncertainties of Equations~\eqref{eq:err_pred}--\eqref{eq:err_gamma} are
-lower bounds: the handbook boiling points, moduli and densities of most
-elements carry no stated uncertainty. Tracing these inputs to their
-original measurements would complete the error budget and allow every
-deviation to be judged against realistic error bars.
+Three steps would strengthen the case: comparison with independent
+ideal-strength estimates (first-principles calculations, and whisker or
+nanostructure measurements near the defect-free limit); an anisotropic
+version of the relation using directional elastic constants and
+facet-resolved surface energies, which the $c/a$ trend suggests could
+capture the HCP outliers; and a first-principles derivation of the factor
+of two, which the cohesive-energy comparison links to the fraction of
+bonds broken at a surface. The propagated uncertainties of
+Equations~\eqref{eq:err_pred}--\eqref{eq:err_gamma} remain lower bounds
+until the handbook boiling points, moduli and densities are traced to
+their original measurements.
 
 \section{7. Conclusion}\label{conclusion}
 
-A compact thermodynamic relation proposed by Moustafaev expresses
-the ideal tensile strength of a crystal in terms of its boiling point,
-elastic modulus, and atomic volume and yields a companion estimate of
-surface energy. Tested across the periodic table, the relation reproduces
-reference surface energies and ideal strengths to within a few percent
-for cubic and hexagonal close-packed metals alike, with median deviations
-of \FCCmedDev{}, \BCCmedDev{} and \HCPmedDev{} percent in ideal
-strength (\FCCmedDevGS{}, \BCCmedDevGS{} and \HCPmedDevGS{} percent in
-surface energy) for face-centered cubic, body-centered cubic, and
-hexagonal elements, respectively. Where an uncertainty is available, most
-deviations are comparable to it. The two largest outliers, beryllium and zinc,
-are explained by anisotropic bonding, diagnosed by the $c/a$ ratio: the
-direction and magnitude of their deviations are consistent with the
-isotropy assumption that they violate. The remaining deviations beyond
-the stated uncertainty (molybdenum, chromium, lead, indium and tin, and
-bismuth outside the four structure groups, about 7 to 15 percent) have no
-established explanation and call first for better surface-energy data.
-Because the relation requires no per-material fitting and no
-electronic-structure computation, it offers a simple and physically
-motivated route to two quantities that are otherwise difficult to obtain,
-and the outlier analysis points to a clear program of refinement for the
-cases where it currently fails.
+The relation $\sigma_T=\sqrt{2k_BT_bE/V_a}$ proposed by Moustafaev, with
+its companion surface-energy estimate, reproduces reference ideal
+strengths with median deviations of \FCCmedDev{}, \BCCmedDev{} and
+\HCPmedDev{}\,\% for FCC, BCC and HCP metals (\FCCmedDevGS{},
+\BCCmedDevGS{} and \HCPmedDevGS{}\,\% in surface energy), mostly within the
+propagated uncertainty, and the boiling point performs as well as the
+measured cohesive energy it stands for. The largest outliers, beryllium
+and zinc, follow from anisotropic bonding marked by their $c/a$ ratios.
+The remaining deviations beyond the stated uncertainty (Mo, Cr, Pb, In,
+Sn and Bi; 7 to 15\,\%) have no established explanation and call first
+for better surface-energy data. Requiring neither fitting nor
+electronic-structure computation, the relation offers a direct route to
+two quantities that are otherwise hard to obtain.
 
 \section{Acknowledgments}\label{acknowledgments}
 
